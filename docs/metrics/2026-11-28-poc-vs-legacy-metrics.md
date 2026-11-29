@@ -16,9 +16,9 @@ Raw data: `queries.json`, `rag-results.json`, `legacy3-results.txt`, `legacy2.sq
 
 ## Corpus facts (verified by query)
 
-- 4,122 published documents; 104,820 rows in `published_material_view`.
+- **Verified from the published views (2026-11-29):** 4,122 documents in `published_documents_view` (3,158 French, 964 English); 104,820 rows in `published_material_view` = 79,974 articles + 20,724 divisions + 4,122 root rows; 79,947 published articles carry text; the Code Civil accounts for 2,576 rows.
 - The library is **Cameroonian law, English and French, mostly French** (titles such as "BP Cameroun contre…"). English questions over French text is the normal case here.
-- **The handoff's "11,000 articles" is wrong.** Do not use it.
+- An earlier internal estimate of "11,000 articles" was wrong; the real article count is 79,974.
 
 ## Finding 1 — legacy search: zero results, then noise (no synonyms, no fallback)
 
@@ -186,7 +186,7 @@ Relevance below was judged by me from article reference, title and the first ~90
 
 | Questions | Result with the Code Civil indexed |
 |---|---|
-| Six adoption questions (Q7–Q12) | **Adoption articles in the reranked top 5 for all six** (e.g. Arts. 344, 346, 347, 358, 360, 369 and the adoption chapter headings). French question Q9 scored rerank 0.85+; the low-rerank cases (Q10, Q11) still surfaced the right section. |
+| Six adoption questions (Q7–Q12) | **Adoption material from the Code Civil (articles or chapter headings) in the reranked top 5 for all six** (e.g. Arts. 344, 346, 347, 358, 360, 369 and the adoption chapter headings). French question Q9 scored rerank 0.85+; the low-rerank cases (Q10, Q11) still surfaced the right section. |
 | Six landlord questions (Q1–Q6) | **Mixed.** Clear hits for 3 (Q1 Art. 1752 on a tenant not furnishing the house; Q2 the *louage* chapter headings; Q4 Art. 1759 on a tenant staying on after the lease). Weak for Q5 (the lease heading surfaced beside unrelated matrimonial-contract headings). **Misses for 2:** Q3 (the French landlord question; Code Civil chunks did not reach the top 5, court judgments outranked them) and Q6 ("expulsion locataire" retrieved "garantie en cas d'éviction", which is a different legal concept). |
 
 Caveats: n = 12, one run; relevance by title/snippet; the rerank scores for landlord questions were mostly near zero (≤ 0.01) except Q6, so rerank confidence is not a usable gate; the Code Civil is the 1889 text and no claim is made that its articles are current law; this shows retrieval only, not answers.
