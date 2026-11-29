@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "K1",
+    "text": "what papers does a tourist need to get a visa to come to Cameroon",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Paragraphe 2",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "4cce3f40-5121-454a-8ff8-6a2abf692625",
+        "title": "Du visa de tourisme",
+        "score": 0.7459801586878219,
+        "snippet": "Du visa de tourisme"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 28",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "23f02d17-05ed-4c22-a06c-957fba242097",
+        "title": "Article 28",
+        "score": 0.713809651959519,
+        "snippet": "Article 28\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nLa délivrance d’un visa de tourisme individuel…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 22",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "36a6fb33-0736-45d7-a032-99a409a51b30",
+        "title": "Article 22",
+        "score": 0.7088133692741394,
+        "snippet": "Article 22\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nLe visa de tourisme, valable pour une ou plusi…"
+      },
+      {
+        "source_ref": "Law on Tourist and Leisure Activities in Cameroon, Section 6",
+        "document_id": "6501ea29-9c1a-44aa-b83c-af1d0a97f1b7",
+        "material_id": "7797d9cc-d89e-4ffc-bea9-2718cee2693c",
+        "title": "Section 6",
+        "score": 0.6925140802553856,
+        "snippet": "Section 6\nLaw on Tourist and Leisure Activities in Cameroon\nAny natural or legal person shall be free to engage in tourist and leisure activities in Cameroon subject to compliance with the laws and regulations in force, …"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 29",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "d4c7bb87-3d9c-4519-95e2-baccc9470d67",
+        "title": "Article 29",
+        "score": 0.6908668691436582,
+        "snippet": "Article 29\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nouane ; Des certificats internationaux de vacc…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 46,
+      "retrieve": 59
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 28",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "23f02d17-05ed-4c22-a06c-957fba242097",
+        "title": "Article 28",
+        "score": 0.14979807,
+        "snippet": "Article 28\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nLa délivrance d’un visa de tourisme individuel…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 22",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "36a6fb33-0736-45d7-a032-99a409a51b30",
+        "title": "Article 22",
+        "score": 0.11815606,
+        "snippet": "Article 22\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nLe visa de tourisme, valable pour une ou plusi…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 29",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "d4c7bb87-3d9c-4519-95e2-baccc9470d67",
+        "title": "Article 29",
+        "score": 0.091200456,
+        "snippet": "Article 29\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nouane ; Des certificats internationaux de vacc…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 29",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "d4c7bb87-3d9c-4519-95e2-baccc9470d67",
+        "title": "Article 29",
+        "score": 0.072071314,
+        "snippet": "Article 29\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nité de six mois au moins ; D’un billet d’avion…"
+      },
+      {
+        "source_ref": "Law on Tourist and Leisure Activities in Cameroon, Section 6",
+        "document_id": "6501ea29-9c1a-44aa-b83c-af1d0a97f1b7",
+        "material_id": "7797d9cc-d89e-4ffc-bea9-2718cee2693c",
+        "title": "Section 6",
+        "score": 0.022148974,
+        "snippet": "Section 6\nLaw on Tourist and Leisure Activities in Cameroon\nAny natural or legal person shall be free to engage in tourist and leisure activities in Cameroon subject to compliance with the laws and regulations in force, …"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K2",
+    "text": "I am a refugee in Cameroon, what proof do I get while my card is still being processed",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Section 3",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "2c686b44-e9cf-4d1e-b410-b43cf83a4e48",
+        "title": "De la carte de refugié",
+        "score": 0.7270171967724379,
+        "snippet": "De la carte de refugié"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Section 1",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "222b9cf5-f1df-4b52-af90-67feff1b0a74",
+        "title": "De la carte de séjour",
+        "score": 0.7020213363145239,
+        "snippet": "De la carte de séjour"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Paragraphe 2",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "e8bfbdcb-406d-43b0-9a1d-b4a48ee44adb",
+        "title": "Des modalités de délivrance et de renouvellement de la carte de réfugié",
+        "score": 0.6962180499770632,
+        "snippet": "Des modalités de délivrance et de renouvellement de la carte de réfugié"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Paragraphe 2",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "70813bb4-088e-4dcf-a813-b67b8afc1e60",
+        "title": "Des modalités de délivrance et de renouvellement de la carte de séjour",
+        "score": 0.6584791344857617,
+        "snippet": "Des modalités de délivrance et de renouvellement de la carte de séjour"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Paragraphe 1",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "b18eb442-c526-47ad-8e9e-0c2ff4371a8e",
+        "title": "Des caractéristiques de la carte de réfugié",
+        "score": 0.6398550892005852,
+        "snippet": "Des caractéristiques de la carte de réfugié"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 29,
+      "retrieve": 13
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 40",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "7c28f9c2-6078-4138-b974-78e9b7a09bb1",
+        "title": "Article 40",
+        "score": 0.67969424,
+        "snippet": "Article 40\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nment de la carte de réfugié donne lieu à la dé…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Article 40",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "7c28f9c2-6078-4138-b974-78e9b7a09bb1",
+        "title": "Article 40",
+        "score": 0.46562847,
+        "snippet": "Article 40\nDécret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun\nLa délivrance de la carte de réfugié est subor…"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, CHAPITRE 4",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "6b467bf8-bcc8-480e-b60e-d5f5419099f7",
+        "title": "DES CARTES DE SEJOUR, DE RESIDENT ET DE REFUGIE SECTION I : DE LA CARTE DE SEJOUR",
+        "score": 0.0023555963,
+        "snippet": "DES CARTES DE SEJOUR, DE RESIDENT ET DE REFUGIE SECTION I : DE LA CARTE DE SEJOUR"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Paragraphe 2",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "e8bfbdcb-406d-43b0-9a1d-b4a48ee44adb",
+        "title": "Des modalités de délivrance et de renouvellement de la carte de réfugié",
+        "score": 0.0019771021,
+        "snippet": "Des modalités de délivrance et de renouvellement de la carte de réfugié"
+      },
+      {
+        "source_ref": "Décret fixant les modalités d’application de la loi n°97/012 du 10 janvier 1997 relative aux conditions d’entrée, de séjour et de sortie des étrangers au Cameroun, Section 3",
+        "document_id": "62770ced-bca4-4539-a807-e1c5450d61cf",
+        "material_id": "2c686b44-e9cf-4d1e-b410-b43cf83a4e48",
+        "title": "De la carte de refugié",
+        "score": 0.0011384484,
+        "snippet": "De la carte de refugié"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K3",
+    "text": "how do they share out council seats between parties after an election when the numbers do not divide evenly",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Law to lay down the conditions for the election of Municipal Councillors, Section 3",
+        "document_id": "6cdf6d45-1f34-40c1-b147-203cc3250676",
+        "material_id": "4cef93f3-a286-42e0-999e-9f450b595d65",
+        "title": "Section 3",
+        "score": 0.6972184181213379,
+        "snippet": "Section 3\nLaw to lay down the conditions for the election of Municipal Councillors\nlocated half of the seats rounded off, if need be, to the nearest whole number above. Where there are two or more top lists with the same…"
+      },
+      {
+        "source_ref": "Loi fixant les conditions d'élection des Conseillers Municipaux, Article 3",
+        "document_id": "174a8c6e-a4d6-4cd1-a2bd-0ed2bbc3a50d",
+        "material_id": "c2a0ad8e-8745-48ac-af59-e4ece36fe3c8",
+        "title": "Article 3",
+        "score": 0.6937065720558167,
+        "snippet": "Article 3\nLoi fixant les conditions d'élection des Conseillers Municipaux\nvées en tête, ces sièges sont répartis à égalité entre lesdites listes. Si le nombre de sièges est impair. Les sièges restants sont attribués aux …"
+      },
+      {
+        "source_ref": "Law to lay down the conditions for the election of Municipal Councillors, Section 3",
+        "document_id": "6cdf6d45-1f34-40c1-b147-203cc3250676",
+        "material_id": "4cef93f3-a286-42e0-999e-9f450b595d65",
+        "title": "Section 3",
+        "score": 0.6866779532038558,
+        "snippet": "Section 3\nLaw to lay down the conditions for the election of Municipal Councillors\nll be allocated to the list with the highest average age. The remaining seats shall be allocated to other lists, through the application …"
+      },
+      {
+        "source_ref": "Decree to lay down the administrative and academic organization of the School of Veterinary Medicine and Science of the University of Ngaoundere, Section 1",
+        "document_id": "12055035-ff21-4a10-9a41-531fe52ec614",
+        "material_id": "152a37d0-b500-458b-a023-4996f8338c02",
+        "title": "Council",
+        "score": 0.6727678775787354,
+        "snippet": "Council"
+      },
+      {
+        "source_ref": "Law to lay down the conditions for the election of Municipal Councillors, Section 3",
+        "document_id": "6cdf6d45-1f34-40c1-b147-203cc3250676",
+        "material_id": "4cef93f3-a286-42e0-999e-9f450b595d65",
+        "title": "Section 3",
+        "score": 0.6704662042578349,
+        "snippet": "Section 3\nLaw to lay down the conditions for the election of Municipal Councillors\nMunicipal councillors shall be elected through a mixed single round ballot, comprising a majority system and a proportional representatio…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 27,
+      "retrieve": 34
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Loi fixant les conditions d'élection des Conseillers Municipaux, Article 3",
+        "document_id": "174a8c6e-a4d6-4cd1-a2bd-0ed2bbc3a50d",
+        "material_id": "c2a0ad8e-8745-48ac-af59-e4ece36fe3c8",
+        "title": "Article 3",
+        "score": 0.35370246,
+        "snippet": "Article 3\nLoi fixant les conditions d'élection des Conseillers Municipaux\nvées en tête, ces sièges sont répartis à égalité entre lesdites listes. Si le nombre de sièges est impair. Les sièges restants sont attribués aux …"
+      },
+      {
+        "source_ref": "Loi fixant les conditions d'élection des Conseillers Municipaux, Article 3",
+        "document_id": "174a8c6e-a4d6-4cd1-a2bd-0ed2bbc3a50d",
+        "material_id": "c2a0ad8e-8745-48ac-af59-e4ece36fe3c8",
+        "title": "Article 3",
+        "score": 0.112137124,
+        "snippet": "Article 3\nLoi fixant les conditions d'élection des Conseillers Municipaux\nsolue des suffrages exprimés, il est attribué à la liste ayant la majorité relative des suffrages exprimés la moitié du nombre de sièges à pourvoi…"
+      },
+      {
+        "source_ref": "Law to lay down the conditions for the election of Municipal Councillors, Section 3",
+        "document_id": "6cdf6d45-1f34-40c1-b147-203cc3250676",
+        "material_id": "4cef93f3-a286-42e0-999e-9f450b595d65",
+        "title": "Section 3",
+        "score": 0.11024819,
+        "snippet": "Section 3\nLaw to lay down the conditions for the election of Municipal Councillors\nmber of votes for each list by the number of seats. Lists which obtain less than of the votes cast shall not be eligible for the proporti…"
+      },
+      {
+        "source_ref": "Law to lay down the conditions for the election of Municipal Councillors, Section 3",
+        "document_id": "6cdf6d45-1f34-40c1-b147-203cc3250676",
+        "material_id": "4cef93f3-a286-42e0-999e-9f450b595d65",
+        "title": "Section 3",
+        "score": 0.099646375,
+        "snippet": "Section 3\nLaw to lay down the conditions for the election of Municipal Councillors\nll be allocated to the list with the highest average age. The remaining seats shall be allocated to other lists, through the application …"
+      },
+      {
+        "source_ref": "Loi fixant les conditions d'élection des Conseillers Municipaux, Article 3",
+        "document_id": "174a8c6e-a4d6-4cd1-a2bd-0ed2bbc3a50d",
+        "material_id": "c2a0ad8e-8745-48ac-af59-e4ece36fe3c8",
+        "title": "Article 3",
+        "score": 0.063437134,
+        "snippet": "Article 3\nLoi fixant les conditions d'élection des Conseillers Municipaux\nmoyenne obtenue en divisant le nombre de voix de chaque liste par le nombre de sièges. Les listes qui obtiennent moins de 5% des suffrages exprimé…"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K4",
+    "text": "can a civil servant join a trade union",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 1",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8dc4989f-ca20-4a70-9fe5-91be8477a465",
+        "title": "Droits des fonctionnaires",
+        "score": 0.7109659314155579,
+        "snippet": "Droits des fonctionnaires"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 2",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "52d1abdb-ae07-44c5-892e-2272171d67e7",
+        "title": "Organes de la fonction publique",
+        "score": 0.6639530658721924,
+        "snippet": "Organes de la fonction publique"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 2",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "e6502a94-8b12-4786-9772-ddb8de6b94ea",
+        "title": "Logement du fonctionnaire",
+        "score": 0.6483094096183777,
+        "snippet": "Logement du fonctionnaire"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 2",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "d17e8b24-60a0-45b3-9b7c-a30a6ebf83df",
+        "title": "Obligations générales des fonctionnaires",
+        "score": 0.6446088936691828,
+        "snippet": "Obligations générales des fonctionnaires"
+      },
+      {
+        "source_ref": "Décret portant organisation et fonctionnement du Secrétariat d’Etat à la Défense Chargé des Anciens Combattants et Victimes de Guerre, 1",
+        "document_id": "af358dc0-ee63-4f05-9d6e-49b4678933af",
+        "material_id": "4baabf25-0e04-4227-a496-b54f0651c839",
+        "title": "Du service personnel, pensions et chancellerie",
+        "score": 0.6410964941324905,
+        "snippet": "Du service personnel, pensions et chancellerie"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 14,
+      "retrieve": 44
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, a.",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "d7ca832d-1b13-420e-a9a9-38d827d1ac92",
+        "title": "Conseil supérieur de la fonction publique",
+        "score": 0.0039405697,
+        "snippet": "Conseil supérieur de la fonction publique"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 1",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8dc4989f-ca20-4a70-9fe5-91be8477a465",
+        "title": "Droits des fonctionnaires",
+        "score": 0.0010689456,
+        "snippet": "Droits des fonctionnaires"
+      },
+      {
+        "source_ref": "Décret portant organisation et fonctionnement du Secrétariat d’Etat à la Défense Chargé des Anciens Combattants et Victimes de Guerre, 1",
+        "document_id": "af358dc0-ee63-4f05-9d6e-49b4678933af",
+        "material_id": "4baabf25-0e04-4227-a496-b54f0651c839",
+        "title": "Du service personnel, pensions et chancellerie",
+        "score": 0.0008616536,
+        "snippet": "Du service personnel, pensions et chancellerie"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Titre 2",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "e1eff421-f949-4ce6-a17b-682bacd831ee",
+        "title": "Ouverture du droit de la pension",
+        "score": 0.0006547372,
+        "snippet": "Ouverture du droit de la pension"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 1",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "1652c24d-f5d1-47a6-bb1e-c50bf5426757",
+        "title": "Recrutement",
+        "score": 0.0006107265,
+        "snippet": "Recrutement"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K5",
+    "text": "est-ce que je peux changer d'opérateur téléphonique et garder le même numéro",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 5",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "3899f698-dbfd-4bad-9c35-55ef610bf131",
+        "title": "Article 5",
+        "score": 0.7219708727615565,
+        "snippet": "Article 5\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nTout abonné désirant conserver son numéro lorsqu’il change d'opér…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 3",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "35913dde-e7a6-45ec-9aac-636108a3c20b",
+        "title": "Article 3",
+        "score": 0.6831055094662625,
+        "snippet": "Article 3\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nté ; Portabilité des numéros : possibilité pour un abonné d'utili…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 15",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "2299b036-a60b-4188-aae1-0c66244ed2cd",
+        "title": "Article 15",
+        "score": 0.6782905459403992,
+        "snippet": "Article 15\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nice doit être assurée, pour un appel vers un numéro porté et un …"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 12",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "436dbfe5-0c5e-4025-b381-cc413c8ed427",
+        "title": "Article 12",
+        "score": 0.6745227575302124,
+        "snippet": "Article 12\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nL'opérateur donneur ne peut refuser la demande de portage présen…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 2",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "85f508a8-0a98-4a0d-8154-daba72180b78",
+        "title": "Article 2",
+        "score": 0.673215389251709,
+        "snippet": "Article 2\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nLes opérateurs des réseaux de communications électroniques ouvert…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 23,
+      "retrieve": 23
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 5",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "3899f698-dbfd-4bad-9c35-55ef610bf131",
+        "title": "Article 5",
+        "score": 0.95855117,
+        "snippet": "Article 5\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nTout abonné désirant conserver son numéro lorsqu’il change d'opér…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 3",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "35913dde-e7a6-45ec-9aac-636108a3c20b",
+        "title": "Article 3",
+        "score": 0.9528563,
+        "snippet": "Article 3\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nté ; Portabilité des numéros : possibilité pour un abonné d'utili…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 2",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "85f508a8-0a98-4a0d-8154-daba72180b78",
+        "title": "Article 2",
+        "score": 0.93898195,
+        "snippet": "Article 2\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nLes opérateurs des réseaux de communications électroniques ouvert…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 3",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "35913dde-e7a6-45ec-9aac-636108a3c20b",
+        "title": "Article 3",
+        "score": 0.68869305,
+        "snippet": "Article 3\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\nl est abonné et même dans le cas où il change d'opérateur ou d’ex…"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Article 3",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "35913dde-e7a6-45ec-9aac-636108a3c20b",
+        "title": "Article 3",
+        "score": 0.6152272,
+        "snippet": "Article 3\nDécret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public\npublic à partir duquel un numéro est porté ; Opérateur receveur :…"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K6",
+    "text": "a casino wants to bring in gaming machines from abroad, who has to approve it",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret précisant les modalités d'application de la loi n°2015/012 du 16 juillet 2015 fixant le régime des jeux de divertissement, d'argent et de hasard, Section 2",
+        "document_id": "77a82308-637d-4e56-ad79-3d803a339300",
+        "material_id": "cc20bfec-2150-4b67-aa27-547017cf4ee4",
+        "title": "Des dispositions spécifiques aux casinos",
+        "score": 0.6445492294162053,
+        "snippet": "Des dispositions spécifiques aux casinos"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, b.",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "301e49c6-3a39-4ed0-9c2a-83ad7748d0f3",
+        "title": "Autorités compétentes",
+        "score": 0.6299784558998618,
+        "snippet": "Autorités compétentes"
+      },
+      {
+        "source_ref": "Loi portant régime financier de l’Etat, Section 3",
+        "document_id": "d517e6ee-e486-4bad-8a78-e2fc8cb300bd",
+        "material_id": "f66063bd-eb8d-4fc7-8cb9-e504c9157277",
+        "title": "De la loi de règlement",
+        "score": 0.6234018392384603,
+        "snippet": "De la loi de règlement"
+      },
+      {
+        "source_ref": "Loi portant régime financier de l’Etat, Chapitre 2",
+        "document_id": "d517e6ee-e486-4bad-8a78-e2fc8cb300bd",
+        "material_id": "1c125438-14ba-4c8c-a1fc-930e450b7e49",
+        "title": "Des autorisations budgétaires",
+        "score": 0.6119225803590592,
+        "snippet": "Des autorisations budgétaires"
+      },
+      {
+        "source_ref": "Décret régissant les activités du secteur de l’électricité, Chapitre 1",
+        "document_id": "c852843f-140f-48c3-840e-2aec87069483",
+        "material_id": "e20018db-c865-4d29-8a49-f1b94bcbcdbd",
+        "title": "Des conditions d’octroi et de renouvellement des concessions, licences et autorisations",
+        "score": 0.611671860069501,
+        "snippet": "Des conditions d’octroi et de renouvellement des concessions, licences et autorisations"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 20,
+      "retrieve": 15
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret précisant les modalités d'application de la loi n°2015/012 du 16 juillet 2015 fixant le régime des jeux de divertissement, d'argent et de hasard, Section 2",
+        "document_id": "77a82308-637d-4e56-ad79-3d803a339300",
+        "material_id": "cc20bfec-2150-4b67-aa27-547017cf4ee4",
+        "title": "Des dispositions spécifiques aux casinos",
+        "score": 0.0264643,
+        "snippet": "Des dispositions spécifiques aux casinos"
+      },
+      {
+        "source_ref": "Loi portant régime financier de l’Etat, Section 3",
+        "document_id": "d517e6ee-e486-4bad-8a78-e2fc8cb300bd",
+        "material_id": "f66063bd-eb8d-4fc7-8cb9-e504c9157277",
+        "title": "De la loi de règlement",
+        "score": 0.0012379003,
+        "snippet": "De la loi de règlement"
+      },
+      {
+        "source_ref": "Décret précisant les modalités d'application de la loi n°2015/012 du 16 juillet 2015 fixant le régime des jeux de divertissement, d'argent et de hasard, Chapitre 1",
+        "document_id": "77a82308-637d-4e56-ad79-3d803a339300",
+        "material_id": "cd73621d-d2d2-4d1c-8c60-5d6c4f8b15d1",
+        "title": "De l'exploitation et du contrôle des jeux relevant du régime de la concession",
+        "score": 0.00076418207,
+        "snippet": "De l'exploitation et du contrôle des jeux relevant du régime de la concession"
+      },
+      {
+        "source_ref": "Décret régissant les activités du secteur de l’électricité, Chapitre 3",
+        "document_id": "c852843f-140f-48c3-840e-2aec87069483",
+        "material_id": "73e2fcc7-9a32-4991-8e20-0e272c42708d",
+        "title": "Des procédures d’octroi des concessions, licences et autorisations de production",
+        "score": 0.00065689476,
+        "snippet": "Des procédures d’octroi des concessions, licences et autorisations de production"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, b.",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "301e49c6-3a39-4ed0-9c2a-83ad7748d0f3",
+        "title": "Autorités compétentes",
+        "score": 0.00061051757,
+        "snippet": "Autorités compétentes"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K7",
+    "text": "can a casino let in someone who asked to be banned from gambling",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Decree to lay down the administrative and academic organization of the School of Veterinary Medicine and Science of the University of Ngaoundere, Section 2",
+        "document_id": "12055035-ff21-4a10-9a41-531fe52ec614",
+        "material_id": "1dea29a1-47b6-404e-a1a0-3c8fcf984e90",
+        "title": "Admission",
+        "score": 0.6062801426303538,
+        "snippet": "Admission"
+      },
+      {
+        "source_ref": "Arrêté fixant les modalités d’attribution et de gestion du code salaire des Etablissements de Microfinance, CHAPITRE 6",
+        "document_id": "300d9024-b6c1-4a68-ae2b-65c8806b5653",
+        "material_id": "85c4be63-0c06-4b76-ab67-31398c63dbb4",
+        "title": "DES INTERDICTIONS",
+        "score": 0.6019263446905122,
+        "snippet": "DES INTERDICTIONS"
+      },
+      {
+        "source_ref": "Décret fixant les conditions de portabilité des numéros des abonnés des opérateurs des réseaux de communications électroniques ouverts au public, Section 1",
+        "document_id": "f0daaed5-3ba8-4246-a5a7-e01cdff8580b",
+        "material_id": "22b7eec2-7583-4b98-a082-f4c1fcd6c858",
+        "title": "De la demande de portage",
+        "score": 0.5905028933586425,
+        "snippet": "De la demande de portage"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Chapitre 4",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "edb753d4-7e67-4674-97ec-f032d0167ecf",
+        "title": "Admission à la retraite",
+        "score": 0.5755460858345032,
+        "snippet": "Admission à la retraite"
+      },
+      {
+        "source_ref": "Decree to lay down the rules and regulations and organization of the profession of Bailiff and Enforcement Agent, CHAPTER 3",
+        "document_id": "7b7a8d68-4ab2-4796-867b-ac0cc75e3648",
+        "material_id": "9d3df5be-460a-407f-8f79-523eb9b4ba3f",
+        "title": "RIGHTS OF BAILIFFS",
+        "score": 0.57503342628479,
+        "snippet": "RIGHTS OF BAILIFFS"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 16,
+      "retrieve": 6
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Arrêté fixant les modalités d’attribution et de gestion du code salaire des Etablissements de Microfinance, CHAPITRE 6",
+        "document_id": "300d9024-b6c1-4a68-ae2b-65c8806b5653",
+        "material_id": "85c4be63-0c06-4b76-ab67-31398c63dbb4",
+        "title": "DES INTERDICTIONS",
+        "score": 0.00038661863,
+        "snippet": "DES INTERDICTIONS"
+      },
+      {
+        "source_ref": "Décret précisant les modalités d'application de la loi n°2015/012 du 16 juillet 2015 fixant le régime des jeux de divertissement, d'argent et de hasard, TITRE 4",
+        "document_id": "77a82308-637d-4e56-ad79-3d803a339300",
+        "material_id": "8f284853-2f52-460a-9549-b61807098639",
+        "title": "DES SANCTIONS",
+        "score": 0.00029199242,
+        "snippet": "DES SANCTIONS"
+      },
+      {
+        "source_ref": "Arrêté fixant les modalités d’attribution et de gestion du code salaire des Etablissements de Microfinance, CHAPITRE 7",
+        "document_id": "300d9024-b6c1-4a68-ae2b-65c8806b5653",
+        "material_id": "653540fe-8d9e-47ae-b1b0-7e34fc8146e5",
+        "title": "DES SANCTIONS",
+        "score": 0.00029199242,
+        "snippet": "DES SANCTIONS"
+      },
+      {
+        "source_ref": "Décret  fixant les règles communes applicables aux marchés des entreprises publiques, CHAPITRE 9",
+        "document_id": "0d9f49a0-a396-48c9-a52b-0255a11b98c7",
+        "material_id": "933fc9d3-16e8-4b26-a9f6-d8f4697f9623",
+        "title": "DES SANCTIONS",
+        "score": 0.00029199242,
+        "snippet": "DES SANCTIONS"
+      },
+      {
+        "source_ref": "Décret fixant les conditions d'exercice des activités du secteur pétrolier aval, CHAPITRE 4",
+        "document_id": "921964f6-4bc0-43c2-b635-c69847d4d7df",
+        "material_id": "fc26aa3f-2c2a-4b60-9318-f40a3f10bbbf",
+        "title": "DES SANCTIONS",
+        "score": 0.00029199242,
+        "snippet": "DES SANCTIONS"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K8",
+    "text": "if a woman in the army dies, can her husband claim a pension",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Titre 1",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "0a2ace06-61b4-4153-9094-2084dddd5207",
+        "title": "Pension des veuves et orphelins des militaires monogames",
+        "score": 0.7797181606292725,
+        "snippet": "Pension des veuves et orphelins des militaires monogames"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Titre 2",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "7b4fd686-0f73-4cca-84be-5557919f0776",
+        "title": "Pension des veuves et orphelins des militaires polygames",
+        "score": 0.7447574138641357,
+        "snippet": "Pension des veuves et orphelins des militaires polygames"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Titre 5",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "81a630a6-a6b1-4fbc-aa58-6bf5062d145f",
+        "title": "Jouissance des pensions",
+        "score": 0.7101471596868552,
+        "snippet": "Jouissance des pensions"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 65",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "aa676e45-712c-4c01-aa7f-89387b0d64ac",
+        "title": "Article 65",
+        "score": 0.7035415382248624,
+        "snippet": "Article 65\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nLa femme séparée ou divorcée, lorsque le jugement n’a pas été prononcé exclusivement…"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 101",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "02a24054-7207-4f9c-bb4d-cf916e6e53c1",
+        "title": "Article 101",
+        "score": 0.695907473564148,
+        "snippet": "Article 101\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nA l’appui de sa demande, la veuve prétendant à la pension doit produire les documen…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 19,
+      "retrieve": 27
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 101",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "02a24054-7207-4f9c-bb4d-cf916e6e53c1",
+        "title": "Article 101",
+        "score": 0.53479844,
+        "snippet": "Article 101\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nA l’appui de sa demande, la veuve prétendant à la pension doit produire les documen…"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 62",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "07d32239-9752-4ffb-a338-8396efb85b36",
+        "title": "Article 62",
+        "score": 0.36527154,
+        "snippet": "Article 62\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nbénéficier le mari. La pension visée au paragraphe précédent est calculée sur la bas…"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 62",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "07d32239-9752-4ffb-a338-8396efb85b36",
+        "title": "Article 62",
+        "score": 0.30194765,
+        "snippet": "Article 62\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nLes veuves des personnels monogames définis à l’article 2 ont droit à une pension de…"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Article 65",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "aa676e45-712c-4c01-aa7f-89387b0d64ac",
+        "title": "Article 65",
+        "score": 0.2002529,
+        "snippet": "Article 65\nDécret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité\nLa femme séparée ou divorcée, lorsque le jugement n’a pas été prononcé exclusivement…"
+      },
+      {
+        "source_ref": "Décret portant organisation du régime des pensions militaires fondées sur la durée des services et des pensions d’invalidité, Titre 1",
+        "document_id": "f9df8711-3231-4bbd-ba09-9f3a98d7cd99",
+        "material_id": "0a2ace06-61b4-4153-9094-2084dddd5207",
+        "title": "Pension des veuves et orphelins des militaires monogames",
+        "score": 0.009891682,
+        "snippet": "Pension des veuves et orphelins des militaires monogames"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K9",
+    "text": "how much does it cost to apply for the engineering entrance exam at the polytechnic school in Douala",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the 1st  year of the Engineering Course, at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 6",
+        "document_id": "986dc4ac-6751-4cfd-8ecd-b75d83359e97",
+        "material_id": "63ea7744-f2b3-42ad-9128-0e2fb13e58a7",
+        "title": "Article 6",
+        "score": 0.8124775774763571,
+        "snippet": "Article 6\nDecision to launch the competitive entrance examination into the 1st  year of the Engineering Course, at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the …"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.8095452317188891,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the 1st year of the Engineering Sciences course at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 6",
+        "document_id": "ce8d28b6-e4cd-4447-bf7c-84315569962a",
+        "material_id": "f97111d4-371f-4446-941c-926c80d2976f",
+        "title": "Article 6",
+        "score": 0.8056098943003921,
+        "snippet": "Article 6\nDecision to launch the competitive entrance examination into the 1st year of the Engineering Sciences course at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to speci…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.7906063434662328,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.7855869041908004,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 29,
+      "retrieve": 32
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.961008,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the 1st  year of the Engineering Course, at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 6",
+        "document_id": "986dc4ac-6751-4cfd-8ecd-b75d83359e97",
+        "material_id": "63ea7744-f2b3-42ad-9128-0e2fb13e58a7",
+        "title": "Article 6",
+        "score": 0.9392935,
+        "snippet": "Article 6\nDecision to launch the competitive entrance examination into the 1st  year of the Engineering Course, at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the …"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the 1st year of the Engineering Sciences course at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 6",
+        "document_id": "ce8d28b6-e4cd-4447-bf7c-84315569962a",
+        "material_id": "f97111d4-371f-4446-941c-926c80d2976f",
+        "title": "Article 6",
+        "score": 0.9347432,
+        "snippet": "Article 6\nDecision to launch the competitive entrance examination into the 1st year of the Engineering Sciences course at the National Higher Polytechnic School of Douala (NHPSD) of the University of Douala, and to speci…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.88439465,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      },
+      {
+        "source_ref": "Decision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the University of Douala, and to specify the number of places available for the academic year 2026/2027, Article 5",
+        "document_id": "3e405f96-8179-4f7a-8f9d-fd487c2c8d6a",
+        "material_id": "8b5ca198-742e-4ef0-951d-d92e2166804b",
+        "title": "Article 5",
+        "score": 0.8490013,
+        "snippet": "Article 5\nDecision to launch the competitive entrance examination into the Third year of the special regime training of the Engineering course at the National Higher Polytechnic School of Douala (NHPSD), of the Universit…"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  {
+    "id": "K10",
+    "text": "is it allowed to promote a civil servant when there is no vacant post",
+    "note": "known-item",
+    "vector_only_top5": [
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 16",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8fcd667f-bdb9-4648-b5d4-96907c553a35",
+        "title": "Article 16",
+        "score": 0.6335925678257615,
+        "snippet": "Article 16\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nste est fixée par arrêté présidenti…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 16",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8fcd667f-bdb9-4648-b5d4-96907c553a35",
+        "title": "Article 16",
+        "score": 0.6182780450069324,
+        "snippet": "Article 16\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nPar dérogation aux dispositions de …"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 15",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "21b80f15-9fa7-41fd-a53f-334d3578b3cb",
+        "title": "Article 15",
+        "score": 0.6062744855880737,
+        "snippet": "Article 15\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nToute nomination ou toute promotion…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 76",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "5d6b5420-4e48-4684-939c-8cf93f40e9b6",
+        "title": "Article 76",
+        "score": 0.6053016185760498,
+        "snippet": "Article 76\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nLe fonctionnaire bénéficie d'un ava…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 76",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "5d6b5420-4e48-4684-939c-8cf93f40e9b6",
+        "title": "Article 76",
+        "score": 0.5966420529271407,
+        "snippet": "Article 76\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nl. Les promotions de carrière ont l…"
+      }
+    ],
+    "vector_only_ms": {
+      "embed": 18,
+      "retrieve": 57
+    },
+    "reranked_top5": [
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 15",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "21b80f15-9fa7-41fd-a53f-334d3578b3cb",
+        "title": "Article 15",
+        "score": 0.39874262,
+        "snippet": "Article 15\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nToute nomination ou toute promotion…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 16",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8fcd667f-bdb9-4648-b5d4-96907c553a35",
+        "title": "Article 16",
+        "score": 0.023336375,
+        "snippet": "Article 16\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nste est fixée par arrêté présidenti…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 76",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "5d6b5420-4e48-4684-939c-8cf93f40e9b6",
+        "title": "Article 76",
+        "score": 0.00753223,
+        "snippet": "Article 76\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nl. Les promotions de carrière ont l…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 76",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "5d6b5420-4e48-4684-939c-8cf93f40e9b6",
+        "title": "Article 76",
+        "score": 0.007345465,
+        "snippet": "Article 76\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nLe fonctionnaire bénéficie d'un ava…"
+      },
+      {
+        "source_ref": "Décret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979, Article 16",
+        "document_id": "d03fdc51-c37b-4863-be32-f5b2d8aafb83",
+        "material_id": "8fcd667f-bdb9-4648-b5d4-96907c553a35",
+        "title": "Article 16",
+        "score": 0.004332411,
+        "snippet": "Article 16\nDécret portant statut général de la Fonction Publique modifié et complété par les Décrets n°s 76/476 du 18 octobre 1976, 77/505 du 15 décembre 1977 et 79/102 du 26 mars 1979\nPar dérogation aux dispositions de …"
+      }
+    ],
+    "answer": "",
+    "timings": {
+      "embed_ms": 0,
+      "retrieve_ms": 0,
+      "rerank_ms": 0,
+      "generate_ms": 0,
+      "total_ms": 0
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  }
+]

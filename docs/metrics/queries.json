@@ -1,0 +1,10 @@
+[
+ {"id":"Q1","text":"how can I adopt a child","note":"user query (rec 28)"},
+ {"id":"Q2","text":"Can I sue my landlord if he removed my things because I am behind on rent","note":"user query (rec 28), paraphrased from speech"},
+ {"id":"Q3","text":"comment adopter un enfant","note":"Q1 in French"},
+ {"id":"Q4","text":"mon propriétaire peut-il m'expulser si je ne paie pas mon loyer","note":"Q2 in French"},
+ {"id":"Q5","text":"what happens if my employer dismisses me without notice","note":"intent query, labour law"},
+ {"id":"Q6","text":"how long before a debt can no longer be claimed in court","note":"intent query, prescription"},
+ {"id":"Q7","text":"Loi relative au bail emphytéotique","note":"CONTROL: exact title lookup, keyword search should win"},
+ {"id":"Q8","text":"rémunération des membres du Gouvernement","note":"CONTROL: close to a document title"}
+]
