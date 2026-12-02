@@ -26,6 +26,20 @@ A small Go proof of concept and measurement harness for **retrieval-augmented se
 - **The gRPC service and the production indexer command**, which depend on private modules.
 - **Raw output files** that contain the names of private parties from published court cases. The write-up keeps the tables and conclusions.
 
+## Models used and what each one does
+
+All three models run on a self-hosted [Kronk](https://github.com/ardanlabs/kronk) model server (an OpenAI-compatible HTTP server, default `http://127.0.0.1:11435`, manual at https://www.kronkai.com/manual). All three are 8-bit quantised (Q8_0). Each is chosen with an environment variable, see `.env.example`.
+
+| Role | Model | Variable | What it does in the pipeline | Size on disk |
+|---|---|---|---|---|
+| Embedding | embeddinggemma-300m (`ggml-org/embeddinggemma-300m-qat-Q8_0`) | `KRONK_EMBED_MODEL` | Turns every chunk, and every question, into a 768-dimension vector for pgvector cosine search. Its input is capped at 512 tokens, which is why chunks are about 400 runes. | 328.6 MB |
+| Reranker | bge-reranker-v2-m3 (`gpustack/bge-reranker-v2-m3-Q8_0`) | `KRONK_RERANK_MODEL` | A cross-encoder that rescores the 12 vector-search candidates against the question and keeps the best 5. | 635.7 MB |
+| Answer | Qwen3-0.6B (`unsloth/Qwen3-0.6B-Q8_0`) | `KRONK_CHAT_MODEL` | Writes the grounded answer from the 5 passages (temperature 0.2, up to 1,024 tokens). Its prompt says to answer only from the context, cite the source, and say it does not know when the context does not support an answer. | 639.4 MB |
+
+Order at question time is question, embedding model, pgvector search (12 candidates), reranker (top 5), answer model. At index time only the embedding model runs.
+
+The answer model is very small. In the measurements in `docs/metrics` it sometimes gave a wrong or inconsistent verdict even when retrieval had found the right documents, so please do not read this choice as a recommendation for legal answers. Those measurements were run on a CPU-only laptop, so only the proportions between stages carry over, not the timings.
+
 ## Running it (sketch)
 
 ```bash
@@ -38,7 +52,7 @@ CFPEVAL_NOGEN=1 go run ./cmd/cfpeval docs/metrics/known-item-queries.json
 SOURCE_DSN=postgres://... go run ./cmd/cfpeval2 questions.json <document-uuid>
 ```
 
-Models used in the measurements: `embeddinggemma-300m` (embedding), `bge-reranker-v2-m3` (rerank), `Qwen3-0.6B` (answer), all quantised and self-hosted.
+The three models and their roles are described in the next section.
 
 ## Caveats worth repeating
 
